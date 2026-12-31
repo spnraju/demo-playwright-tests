@@ -17,10 +17,10 @@ jobs:
         browser: [chrome, firefox, webkit]
     runs-on: windows-latest        
     steps:
-      - uses: actions/checkout@master
-      - uses: actions/setup-node@master
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
       - run: yarn install
       - run: yarn run setup
       - run: yarn run test:${{ matrix.browser }}
